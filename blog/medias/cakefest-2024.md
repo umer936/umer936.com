@@ -1,3 +1,12 @@
+---
+title: CakeFest-2024
+date: 07/25/2024
+img: https://cakefest.org/cakefest/img/cakefest-logo.svg
+imgClasses: bg-info-subtle
+categories: talks, php, software
+summary: Production-minded CakePHP talk focused on scalable delivery, operations, and progressive modernization.
+---
+
 # CakeFest 2024 (Jul 25, 2024) - Shipping and Scaling CakePHP in Real Environments
 
 CakeFest 2024 was a chance to share practical lessons from building and operating CakePHP applications for scientific and engineering teams.

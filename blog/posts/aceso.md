@@ -1,3 +1,11 @@
+---
+title: Aceso
+date: 03/09/2026
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg
+categories: hardware, software, education
+summary: Aceso: Harnessing Technology to Support Children's Mental Health. Senior design project combining engineering, mental health awareness, and innovation.
+---
+
 # Aceso: Harnessing Technology to Support Children’s Mental Health
 
 **Dates:** Fall 2019 to Spring 2020

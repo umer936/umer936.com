@@ -1,3 +1,11 @@
+---
+title: SVN2GIT
+date: 11/21/2023
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg
+categories: software, devops
+summary: Convert SVN repo to Git
+---
+
 Quick steps to migrate SVN to Git repo
 
 Setup a place for it. GitHub, GitLab, a private repo

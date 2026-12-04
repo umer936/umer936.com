@@ -1,3 +1,11 @@
+---
+title: Car Diagnostics Logger
+date: 12/15/2015
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg
+categories: hardware, software
+summary: A Raspberry Pi-based OBD-II car diagnostics monitor and logger, built for privacy-oriented collection of vehicle metrics like RPM, temperatures, tire pressures, and engine codes.
+---
+
 ## Car Diagnostics Monitor and Logger
 
 **Type**: Personal

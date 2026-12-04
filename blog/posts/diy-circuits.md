@@ -1,3 +1,11 @@
+---
+title: DIY Circuits
+date: 08/15/2023
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/26a1.svg
+categories: hardware, diy
+summary: A personal project to create printed circuit boards (PCBs) at home, born out of necessity during COVID-19 when access to the UT Austin Makerspace was restricted.
+---
+
 ## Project 2: At Home Circuits
 
 **Type**: Personal  

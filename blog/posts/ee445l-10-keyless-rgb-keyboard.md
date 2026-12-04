@@ -1,3 +1,11 @@
+---
+title: 10-Keyless RGB Keyboard
+date: 07/17/2026
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2328.svg
+categories: hardware, software, education
+summary: UT Austin ECE EE445L final project: custom 10-keyless keyboard with individually addressable RGB backlighting, USB interface, and onboard macro recording.
+---
+
 # 10-Keyless RGB Keyboard with Macro Recording (UT Austin EE445L)
 
 **Course:** ECE EE445L Final Project  

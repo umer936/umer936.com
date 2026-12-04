@@ -43,6 +43,13 @@ Options -Indexes
     RewriteEngine On
     RewriteBase /
 
+    # Linkable blog entries: /blog/posts/<slug> and /blog/medias/<slug>
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^blog/(posts|medias)/([A-Za-z0-9_-]+)/?$ blog/entry.php?type=$1&slug=$2 [L,QSA]
+
+    RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
     # Serve old top-level talk URLs from a matching directory in /talks.
     RewriteCond %{DOCUMENT_ROOT}/talks/$1 -d
     RewriteRule ^([^/]+)(/.*)?$ talks/$1$2 [L]

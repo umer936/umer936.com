@@ -2,18 +2,11 @@
 include_once '../header.php';
 require_once __DIR__ . '/../page_elements/collection_helpers.php';
 require_once __DIR__ . '/../content/ContentCategory.php';
+require_once __DIR__ . '/../content/ContentRepository.php';
 $sectionHeaderClasses = $sectionHeaderClasses ?? 'container fs-1 text-center mt-5 section-header fw-bold';
 
-$contentCatalog = require_once __DIR__ . '/../content/content_catalog.php';
-$blogPosts = $contentCatalog['posts'];
-$mediaPosts = $contentCatalog['media'];
-
-uasort($blogPosts, static function ($a, $b) {
-    return strtotime($b['date']) <=> strtotime($a['date']);
-});
-uasort($mediaPosts, static function ($a, $b) {
-    return strtotime($b['date']) <=> strtotime($a['date']);
-});
+$blogPosts = ContentRepository::sortedEntries('posts');
+$mediaPosts = ContentRepository::sortedEntries('medias');
 
 $blogCategories = collectionSectionCategories($blogPosts, ContentCategory::$ALL);
 $mediaCategories = collectionSectionCategories($mediaPosts, ContentCategory::$ALL);

@@ -1,3 +1,11 @@
+---
+title: FIRST Robotics
+date: 08/15/2023
+img: /frclocks_archive/FIRST_Horz_RGB.png
+categories: robotics, education
+summary: Former FTC and FRC Student; now mentor BroncBotz 3481, FTC 4008/6976/4602, and TMI FTC 6221.
+---
+
 ## FIRST Robotics Timeline
 
 I've been involved in FIRST robotics as both a student and a mentor across FTC and FRC.

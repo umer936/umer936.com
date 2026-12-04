@@ -1,3 +1,11 @@
+---
+title: Windows tmp on startup
+date: 04/01/2026
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg
+categories: software, devops
+summary: A tiny PowerShell startup script that clears C:\tmp so Windows behaves more like Linux /tmp.
+---
+
 ## Making `C:\tmp` Behave Like Linux `/tmp` on Windows
 
 One Linux feature I really like is having a `/tmp` folder where I can throw temporary files and let them get cleared automatically later. To get something similar on Windows, I use a `C:\tmp` folder and clear it on startup.

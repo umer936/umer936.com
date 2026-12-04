@@ -1,3 +1,11 @@
+---
+title: SwRI: Solar Eclipse Initiative (2025, 15-R6395)
+date: 08/16/2025
+img: ./medias/images/swri-solar-eclipse-initiative-2025_1.jpg
+categories: press, space, hardware
+summary: Continuation of the SwRI Solar Eclipse Initiative in 2025, documenting updated outreach execution and team contributions.
+---
+
 # SwRI IR&D (Earth and Space): The Solar Eclipse Initiative (2025), 15-R6395
 
 This SwRI internal R&D feature documents continued Solar Eclipse Initiative work in the 2025 cycle.

@@ -1,3 +1,11 @@
+---
+title: Hybrid-Hybrid Kubernetes Cluster
+date: 10/15/2023
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg
+categories: software, cloud, devops
+summary: Deploying spacecraft web applications in a hybrid Kubernetes cluster spanning on-premises servers, a high-performance computing cluster, and AWS developed at Southwest Research Institute.
+---
+
 ## Spacecraft Web Applications in a Hybrid Kubernetes Cluster
 
 ![Spacecraft Web Applications in a Hybrid Kubernetes Cluster](./posts/images/hybrid-kubernetes-spacecraft-web-applications_1.png)

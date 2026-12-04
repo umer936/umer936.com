@@ -1,3 +1,11 @@
+---
+title: CakePHP Framework Upgrades: 2.x → 3.x → 4.x
+date: 08/24/2026
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cakephp/cakephp-original.svg
+categories: software, php, devops
+summary: Strategies and gotchas for upgrading CakePHP across major versions, including the critical JsHelper migration.
+---
+
 It's a good bit of work (especially on a large project), but I've done it a handful of times.
 
 I used the upgrade tool from 2.x → 3.x using the upgrade tool

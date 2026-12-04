@@ -1,3 +1,11 @@
+---
+title: SwRI: Flight Analog Testing of Alternatives to Ebonol-C
+date: 07/17/2026
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f52c.svg
+categories: press, hardware, space, science
+summary: SwRI Earth and Space internal R&D feature on flight-analog testing for ultraviolet suppression alternatives used in electrostatic analyzers.
+---
+
 # SwRI IR&D (Earth and Space): Flight Analog Testing of Alternatives to Ebonol-C Blackening for Electrostatic Analyzers
 
 This SwRI internal R&D feature highlights flight-analog testing work focused on alternatives to Ebonol-C blackening for electrostatic analyzers.

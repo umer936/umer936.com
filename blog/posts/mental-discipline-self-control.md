@@ -1,3 +1,11 @@
+---
+title: 7 Habits for Mental Discipline & Self-Control
+date: 05/24/2026
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4cb.svg
+categories: writing, personal, productivity
+summary: A practical checklist for self-control: sugar reset, hydration, social feed curation, daily meditation, cold-finish showers, a weekly 3-hour disappear block, and nightly reflection.
+---
+
 # 7 Habits for Mental Discipline & Self-Control
 
 Your attention and your time are your most valuable assets. If you protect those, almost everything else gets easier.

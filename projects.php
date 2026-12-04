@@ -2,8 +2,9 @@
 require_once __DIR__ . '/ProjectCategory.php';
 require_once __DIR__ . '/page_elements/collection_helpers.php';
 
-$contentCatalog = require_once __DIR__ . '/content/content_catalog.php';
-$projects = $contentCatalog['projects'];
+require_once __DIR__ . '/content/ContentRepository.php';
+
+$projects = ContentRepository::projects();
 $initialProjectsToShow = 6;
 $yearMin = 2014;
 $yearMax = (int) date('Y');

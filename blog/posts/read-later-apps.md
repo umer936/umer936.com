@@ -1,3 +1,11 @@
+---
+title: Read Later Apps
+date: 09/20/2026
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f516.svg
+categories: software, productivity, web
+summary: Pocket is dead, so I compared a few self-hosted read-later options: ReadDeck, Karakeep, Linkwarden, Wallabag, and Shiori. Linkwarden and Wallabag came out on top.
+---
+
 I wanted a Pocket replacement.
 
 Pocket is dead now. MyMind was probably my favorite since it does the whole AI bookmarks / notes / highlights thing really well, but I like self-hosting and I wasn't using it enough.

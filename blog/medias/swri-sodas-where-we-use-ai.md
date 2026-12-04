@@ -1,3 +1,11 @@
+---
+title: SwRI SODAS: Where We Use AI
+date: 08/18/2026
+img: /SwRI_AI_Talk/img/PHPStorm.png
+categories: talks, ai, software
+summary: A short SwRI SODAS talk on practical AI usage: start from a demo, use the IDE to accelerate the first pass, and keep humans focused on security, integration, and deployment.
+---
+
 # SwRI SODAS: Where We Use AI
 
 This short internal talk covered where AI helps most in my day-to-day workflow: getting past the tedious first pass so more time can go toward discovery, architecture, and real integration work.

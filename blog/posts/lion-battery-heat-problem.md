@@ -1,3 +1,11 @@
+---
+title: The Growing Problem With Li-ion Batteries in Hot Climates
+date: 06/25/2026
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f50b.svg
+categories: hardware, science
+summary: Modern power tool batteries like Ryobi switched from NiMH to Li-ion, but there's a problem: they can't handle Texas heat. What you need to know about thermal limits, fire bags, and safe storage.
+---
+
 # The Growing Problem With Li-ion Batteries in Hot Climates
 
 For modern power tools, like Ryobi or DeWalt, you're probably using lithium-ion batteries. This is actually something that changed about a decade ago. 

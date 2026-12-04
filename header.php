@@ -8,14 +8,36 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="#3C1D5A">
     <meta name="apple-mobile-web-app-title" content="Umer Salman">
     <meta name="author" content="Umer Salman">
-    <meta property="og:title" content="Umer Salman (umer936)">
-    <meta property="og:description" content="CODER | PROGRAMMER | DESIGNER">
-    <meta property="og:image" content="https://umer936.com/images/og-image.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:url" content="https://umer936.com">
-    <title>Umer Salman</title>
+    <?php
+    // Pages may set $pageTitle, $pageDescription, $pageImage, $pageUrl, $pageType, $pageJsonLd before including this header.
+    $metaTitle = $pageTitle ?? 'Umer Salman (umer936)';
+    $metaDescription = $pageDescription ?? 'CODER | PROGRAMMER | DESIGNER';
+    $metaImage = $pageImage ?? 'https://umer936.com/images/og-image.png';
+    $metaUrl = $pageUrl ?? 'https://umer936.com';
+    $metaIsDefaultImage = !isset($pageImage);
+    ?>
+    <meta property="og:type" content="<?= htmlspecialchars($pageType ?? 'website', ENT_QUOTES) ?>">
+    <meta property="og:title" content="<?= htmlspecialchars($metaTitle, ENT_QUOTES) ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($metaDescription, ENT_QUOTES) ?>">
+    <meta name="description" content="<?= htmlspecialchars($metaDescription, ENT_QUOTES) ?>">
+    <meta property="og:image" content="<?= htmlspecialchars($metaImage, ENT_QUOTES) ?>">
+    <?php if ($metaIsDefaultImage) { ?>
+        <meta property="og:image:type" content="image/png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+    <?php } ?>
+    <meta property="og:url" content="<?= htmlspecialchars($metaUrl, ENT_QUOTES) ?>">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<?= htmlspecialchars($metaTitle, ENT_QUOTES) ?>">
+    <meta name="twitter:description" content="<?= htmlspecialchars($metaDescription, ENT_QUOTES) ?>">
+    <meta name="twitter:image" content="<?= htmlspecialchars($metaImage, ENT_QUOTES) ?>">
+    <?php if (isset($pageUrl)) { ?>
+        <link rel="canonical" href="<?= htmlspecialchars($pageUrl, ENT_QUOTES) ?>">
+    <?php } ?>
+    <?php if (!empty($pageJsonLd)) { ?>
+        <script type="application/ld+json"><?= json_encode($pageJsonLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
+    <?php } ?>
+    <title><?= htmlspecialchars($pageTitle ?? 'Umer Salman', ENT_QUOTES) ?></title>
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5/dist/css/bootstrap.min.css"
           rel="stylesheet">
@@ -24,6 +46,10 @@
 
     <?php
     $currentPath = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?: '/';
+    // Individual blog entries highlight the "blog" nav item.
+    if (strncmp($currentPath, '/blog/', 6) === 0) {
+        $currentPath = '/blog/';
+    }
     $navItems = [
             '/' => ['label' => 'home', 'color' => 'blue'],
             '/blog/' => ['label' => 'blog', 'color' => 'red'],

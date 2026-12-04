@@ -1,3 +1,11 @@
+---
+title: Over-the-air Motorized TV Antenna unnecessary
+date: 05/24/2026
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4e1.svg
+categories: hardware, diy, science
+summary: I almost built an ESP32 antenna rotator for Spurs OTA games, then realized all major local stations come from about the same direction.
+---
+
 I was trying to watch a Spurs game over the air, and my cheap AliExpress antenna only worked well at certain angles.
 
 I figured that I would need to point the antenna toward the TV broadcast towers. So I figured I should either get a better antenna or build some motorized rotating antenna with ESP32 electronics, automatic channel based aiming, etc.

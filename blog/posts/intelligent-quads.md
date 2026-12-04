@@ -1,3 +1,11 @@
+---
+title: Intelligent Quads
+date: 08/15/2023
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg
+categories: robotics, software
+summary: Co-founded Intelligent Quads (IQ), a modular and customizable drone platform startup spun off from Texas Aerial Robotics, enabling companies and researchers to build innovative drone applications.
+---
+
 ## Intelligent Quads: Empowering Drone Innovation
 
 **Type**: Professional/Personal

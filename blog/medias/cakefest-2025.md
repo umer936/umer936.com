@@ -1,3 +1,12 @@
+---
+title: CakeFest-2025
+date: 08/10/2025
+img: https://cakefest.org/cakefest/img/cakefest-logo.svg
+imgClasses: bg-info-subtle
+categories: talks, php, software
+summary: Talk on practical CakePHP power-ups: logging, query performance, and WebAssembly-based workflows.
+---
+
 # CakeFest 2025 (Aug 10, 2025) - Power-Ups for Modern CakePHP Applications
 
 At CakeFest 2025, I presented a set of practical "power-ups" we have been applying to CakePHP applications in active production.

@@ -1,3 +1,11 @@
+---
+title: CentOS_PHP_7-8
+date: 12/27/2023
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg
+categories: software, php, linux, devops
+summary: RHEL (e.g. CentOS) guide to upgrading PHP from 7 to 8
+---
+
 If you're on a RHEL distribution, follow these steps:
 
 1) Go here: https://rpms.remirepo.net/wizard/

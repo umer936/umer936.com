@@ -1,3 +1,11 @@
+---
+title: SwRI: Prototype Cloud-Based Space Science Operations Center (15-R6277)
+date: 01/01/2024
+img: ./medias/images/swri-prototype-cloud-space-science-ops-center_1.jpg
+categories: press, cloud, software, space
+summary: SwRI Earth and Space internal R&D feature on prototyping cloud infrastructure and services for space science operations.
+---
+
 # SwRI IR&D (Earth and Space): A Prototype Cloud-Based Space Science Operations Center, 15-R6277
 
 This SwRI internal R&D feature describes prototype work for a cloud-based space science operations center.

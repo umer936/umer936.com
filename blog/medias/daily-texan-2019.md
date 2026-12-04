@@ -1,3 +1,11 @@
+---
+title: Daily Texan (UT Robotics)
+date: 02/12/2019
+img: /images/daily-texan-card.svg
+categories: press, robotics, education
+summary: Daily Texan coverage of the Anna Hiss Gym renovation for robotics programs, including an interview with me.
+---
+
 # Daily Texan (Feb 12, 2019) - Anna Hiss Gym Robotics Expansion
 
 The Daily Texan covered construction plans at Anna Hiss Gym to house robotics programs at UT Austin.

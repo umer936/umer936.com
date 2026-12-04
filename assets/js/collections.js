@@ -231,18 +231,6 @@
             keyboard: false,
         });
 
-        function openModalFromHash() {
-            const hash = window.location.hash.substring(1);
-            if (!hash) {
-                return;
-            }
-
-            const title = decodeURI(hash);
-            const button = document.querySelector('[data-modal-title="' + title + '"]');
-            if (button) {
-                button.click();
-            }
-        }
 
         modal.addEventListener('show.bs.modal', function (event) {
             const button = event.relatedTarget;
@@ -252,10 +240,15 @@
 
             const title = button.getAttribute('data-modal-title');
             const type = button.getAttribute('data-modal-type');
-            const url = '/blog/' + type + '/?postName=' + button.getAttribute('data-modal-url');
+            const url = '/blog/' + type + '/?slug=' + encodeURIComponent(button.getAttribute('data-modal-slug'));
             const modalBody = this.querySelector('.modal-body');
 
             this.querySelector('.modal-title').textContent = title;
+
+            const permalink = document.createElement('a');
+            permalink.href = button.getAttribute('href');
+            permalink.textContent = 'Permalink';
+            this.querySelector('.modal-footer').replaceChildren(permalink);
 
             fetch(url)
                 .then((response) => response.text())
@@ -267,15 +260,7 @@
                     });
                 })
                 .catch((error) => console.error('Error fetching modal content:', error));
-
-            window.history.pushState(null, null, '#' + encodeURI(title));
         });
-
-        modal.addEventListener('hide.bs.modal', function () {
-            window.history.pushState(null, null, window.location.pathname);
-        });
-
-        openModalFromHash();
     }
 
     document.addEventListener('DOMContentLoaded', function () {

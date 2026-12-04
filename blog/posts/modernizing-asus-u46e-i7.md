@@ -1,3 +1,11 @@
+---
+title: Modernizing My ASUS U46E i7
+date: 05/22/2026
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg
+categories: hardware, linux, diy
+summary: Reviving an old ASUS U46E with an SSD, AC 7265 5 GHz Wi-Fi, Fedora upgrades, and external-display troubleshooting.
+---
+
 # Modernizing My ASUS U46E (i7) in 2026
 
 I decided to bring one of my old laptops back to life instead of letting it keep collecting dust.

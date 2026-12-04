@@ -1,3 +1,11 @@
+---
+title: Chlorine in Your Tap Water Isn't the Problem
+date: 07/29/2026
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f6b0.svg
+categories: science, writing
+summary: Countries like Switzerland often skip chlorine residuals not because chlorine is bad, but because their infrastructure is good enough not to need it. The US is different. Until we invest in better systems, chlorine is doing its job.
+---
+
 # Chlorine in Your Tap Water Isn't the Problem
 
 People are often surprised to learn that countries like Switzerland and the Netherlands frequently do not maintain chlorine residuals in their drinking water the way the United States does.

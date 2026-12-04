@@ -1,3 +1,11 @@
+---
+title: SwRI: Solar Eclipse Initiative (2024, 15-R6395)
+date: 04/08/2024
+img: ./medias/images/swri-solar-eclipse-initiative-2024_1.jpg
+categories: press, space, hardware
+summary: SwRI Earth and Space internal R&D feature for the 2024 Solar Eclipse Initiative, including outreach activities and project outcomes.
+---
+
 # SwRI IR&D (Earth and Space): The Solar Eclipse Initiative (2024), 15-R6395
 
 This SwRI internal R&D feature documents the 2024 Solar Eclipse Initiative project work.

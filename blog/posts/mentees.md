@@ -1,3 +1,11 @@
+---
+title: Mentees
+date: 07/17/2026
+img: https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f393.svg
+categories: education, personal, writing
+summary: A running mentorship log across Bronc Botz, SwRI YES, and independent-study students working on projects from Fortran-to-Julia benchmarks to spaceflight hardware testing.
+---
+
 # Mentees
 
 I've had mentees over the years, and things have gone well.

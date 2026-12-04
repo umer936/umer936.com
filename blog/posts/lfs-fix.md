@@ -1,3 +1,11 @@
+---
+title: Git + LFS Stuck File Quick Fix
+date: 05/07/2026
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg
+categories: software, devops
+summary: A quick runbook for fixing Git LFS pull failures caused by remote and endpoint mismatches.
+---
+
 
 # Git + LFS Stuck File or "Not Found": A Quick Fix Guide
 

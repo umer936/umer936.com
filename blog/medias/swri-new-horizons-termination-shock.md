@@ -1,3 +1,11 @@
+---
+title: SwRI: New Horizons Termination Shock Preparatory Science (19-R6587)
+date: 08/12/2025
+img: ./medias/images/swri-new-horizons-termination-shock_1.jpg
+categories: press, space, hardware
+summary: SwRI internal R&D feature on support for New Horizons heliophysics termination shock preparatory science and related tooling updates.
+---
+
 # SwRI IR&D (Earth and Space): Support for New Horizons Heliophysics Termination Shock Funding Augmentation and Preparatory Science, 19-R6587
 
 This SwRI internal R&D feature covers support work for New Horizons heliophysics termination shock funding augmentation and preparatory science.

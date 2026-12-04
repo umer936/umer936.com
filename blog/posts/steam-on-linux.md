@@ -1,3 +1,11 @@
+---
+title: Steam on Linux
+date: 03/09/2026
+img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg
+categories: software, linux, gaming
+summary: Fix White Screen of Death launching Steam games on Fedora 43. Also fixes laggy Big Picture Mode.
+---
+
 # Steam and Proton Gaming on Fedora 43 with NVIDIA
 
 Switching from Windows to Fedora 43, I had trouble running Steam and Proton games. Here’s how I fixed white screens and laggy Big Picture mode.
