@@ -7,6 +7,13 @@ require_once __DIR__ . '/../ProjectCategory.php';
 return [
     'projects' => [
         [
+            'title' => '936 Balloons - Mission: Steal the Moon',
+            'text' => 'Building a 200-inch inflatable moon for a Christmas lights show, with prototype, material, and projector tests documented on an interactive project website.',
+            'years' => '2026-2026',
+            'categories' => [ProjectCategory::HARDWARE, ProjectCategory::SOFTWARE, ProjectCategory::INPROG],
+            'link' => ['title' => 'Project & Source', 'link' => 'https://github.com/umer936/936balloons.org'],
+        ],
+        [
             'title' => 'Make Something Great Again',
             'text' => 'A parody of Trump\'s campaign slogan, inspired by the Straight Outta Compton meme generator. Choose a background and text: a Mars rover with "MAKE MARS GREAT AGAIN", for example.',
             'years' => '2015-2026',
